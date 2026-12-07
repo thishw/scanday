@@ -2,79 +2,99 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://scanday.kr/</loc>
-    <lastmod>2026-12-05T18:36:47+09:00</lastmod>
+    <lastmod>2026-12-01T14:42:25+09:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/</loc>
-    <lastmod>2026-12-04T18:01:04+09:00</lastmod>
+    <lastmod>2026-12-01T14:19:56+09:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/academic-poster-printing.html</loc>
-    <lastmod>2026-10-19T12:20:01+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/bulk-spring-binding.html</loc>
-    <lastmod>2026-12-05T15:57:55+09:00</lastmod>
+    <lastmod>2026-12-01T14:21:53+09:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/chuseok-weekend-open.html</loc>
-    <lastmod>2026-10-19T12:20:01+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/corporate-dx-solution.html</loc>
-    <lastmod>2026-12-04T17:06:25+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/family-photo-fine-art-prints.html</loc>
-    <lastmod>2026-11-13T13:47:05+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/ipad-bookscan-ocr.html</loc>
-    <lastmod>2026-12-04T17:00:00+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/long-poster-printing.html</loc>
-    <lastmod>2026-11-17T13:51:11+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/premium-spring-binding.html</loc>
-    <lastmod>2026-12-04T16:53:24+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://scanday.kr/blog/print-spring-binding.html</loc>
+    <lastmod>2026-12-05T22:38:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/scan-price-guide.html</loc>
-    <lastmod>2026-12-04T18:01:04+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/self-bookscan-process.html</loc>
-    <lastmod>2026-11-13T13:47:05+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/smart-pdf-bookscan.html</loc>
-    <lastmod>2026-12-04T17:12:14+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/sunday-weekend-open.html</loc>
-    <lastmod>2026-12-04T16:15:59+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/wangsimni-scan-print-binding.html</loc>
-    <lastmod>2026-11-13T13:47:05+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/wangsimni-spring-binding-price.html</loc>
-    <lastmod>2026-12-05T16:18:53+09:00</lastmod>
+    <lastmod>2026-11-26T11:02:04+09:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/weekend-poster-and-plan-printing.html</loc>
-    <lastmod>2026-11-13T13:47:05+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/weekend-poster-printing.html</loc>
-    <lastmod>2026-12-04T16:15:59+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/blog/why-recommend-bookscan.html</loc>
-    <lastmod>2026-12-04T16:15:59+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://scanday.kr/price-bookscan/</loc>
+    <lastmod>2026-11-26T12:00:44+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://scanday.kr/price-document-scan/</loc>
+    <lastmod>2026-11-26T12:00:44+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://scanday.kr/price-poster-printing/</loc>
+    <lastmod>2026-11-26T12:00:44+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://scanday.kr/price-print-binding/</loc>
+    <lastmod>2026-11-26T12:00:44+09:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/price_calculator.html</loc>
@@ -82,18 +102,18 @@
   </url>
   <url>
     <loc>https://scanday.kr/privacy-policy.html</loc>
-    <lastmod>2026-10-19T12:20:01+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/services/binding.html</loc>
-    <lastmod>2026-12-05T16:18:53+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/services/poster.html</loc>
-    <lastmod>2026-10-19T12:20:01+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
   <url>
     <loc>https://scanday.kr/services/scan.html</loc>
-    <lastmod>2026-12-05T16:18:53+09:00</lastmod>
+    <lastmod>2026-11-17T04:51:23+00:00</lastmod>
   </url>
 </urlset>
