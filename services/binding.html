@@ -14,7 +14,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>왕십리·한양대 스프링 제본 및 분철 | 스캔데이 왕십리점</title>
-  <meta name="description" content="장비를 이용한 정밀 재단과 튼튼한 프리미엄 스프링 제본. 대학생 전공책 분철부터 기업 문서 아카이빙까지 완벽 지원.">
+  <meta name="description" content="왕십리역 6번 출구 도보 261m. 스프링제본 권당 3,000원, 재단 권당 1,000원. 전공책 분철, 논문·자료집 제본, 북스캔 후 복원 제본까지 크리스탈 링으로 깔끔하게. 네이버 예약으로 방문하세요.">
   <link rel="icon" href="../assets/favicon-64.png">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style/style.css?v=20261001-6">
@@ -27,6 +27,16 @@
     .feature-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
     .feature-item { padding: 30px; background: white; border-radius: 20px; border: 1px solid var(--border-light); box-shadow: var(--shadow-soft); }
     .cta-area { text-align: center; padding: 60px 0; background: var(--bg-light); }
+    .price-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: white; }
+    .price-table th, .price-table td { padding: 14px 16px; border: 1px solid var(--border-light); text-align: left; }
+    .price-table th { background: var(--bg-alt); }
+    .price-table td.price { text-align: right; font-weight: 700; white-space: nowrap; }
+    .step-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 32px; padding: 0; list-style: none; }
+    .step-list li { padding: 26px; background: white; border-radius: 20px; border: 1px solid var(--border-light); box-shadow: var(--shadow-soft); }
+    .step-list .step-no { display: inline-block; font-weight: 700; margin-bottom: 10px; }
+    .use-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 32px; }
+    .use-item { padding: 26px; background: white; border-radius: 20px; border: 1px solid var(--border-light); box-shadow: var(--shadow-soft); }
+    .related-links { margin-top: 16px; line-height: 1.9; }
   </style>
 
   <!-- Google AdSense -->
@@ -34,7 +44,7 @@
   <meta name="naver-site-verification" content="434c06e5dd45b952ba3fe3e7b7217db9660a5e69" />
   <link rel="canonical" href="https://scanday.kr/services/binding.html">
   <meta property="og:title" content="왕십리·한양대 스프링 제본 및 분철 | 스캔데이 왕십리점">
-  <meta property="og:description" content="장비를 이용한 정밀 재단과 튼튼한 프리미엄 스프링 제본. 대학생 전공책 분철부터 기업 문서 아카이빙까지 완벽 지원.">
+  <meta property="og:description" content="왕십리역 6번 출구 도보 261m. 스프링제본 권당 3,000원, 재단 권당 1,000원. 전공책 분철, 논문·자료집 제본, 북스캔 후 복원 제본까지 크리스탈 링으로 깔끔하게. 네이버 예약으로 방문하세요.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://scanday.kr/services/binding.html">
   <meta property="og:image" content="https://scanday.kr/assets/premium_spring_binding.webp">
@@ -45,13 +55,33 @@
   "@id": "https://scanday.kr/services/binding.html#service",
   "name": "왕십리·한양대 스프링 제본 및 분철",
   "url": "https://scanday.kr/services/binding.html",
-  "description": "장비를 이용한 정밀 재단과 튼튼한 프리미엄 스프링 제본. 대학생 전공책 분철부터 기업 문서 아카이빙까지 완벽 지원.",
+  "description": "왕십리역 6번 출구 도보 261m. 스프링제본 권당 3,000원, 재단 권당 1,000원. 전공책 분철, 논문·자료집 제본, 북스캔 후 복원 제본까지 크리스탈 링으로 깔끔하게. 네이버 예약으로 방문하세요.",
   "provider": {
     "@type": "LocalBusiness",
     "@id": "https://scanday.kr/#localbusiness",
     "name": "스캔데이 왕십리점",
     "url": "https://scanday.kr/"
-  }
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "스프링제본 (크리스탈 링)"
+      },
+      "price": "3000",
+      "priceCurrency": "KRW"
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "재단 (분철·스캔 전 재단)"
+      },
+      "price": "1000",
+      "priceCurrency": "KRW"
+    }
+  ]
 }
   </script>
   <script type="application/ld+json">
@@ -76,6 +106,70 @@
       "position": 3,
       "name": "왕십리·한양대 스프링 제본 및 분철",
       "item": "https://scanday.kr/services/binding.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "스프링제본 가격은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "스프링제본은 권당 3,000원, 재단은 권당 1,000원이에요. 출력 후 제본은 인쇄비와 제본비를 합쳐서 계산해요. 예를 들어 A4 흑백 100쪽 인쇄와 1권 제본은 8,000원이에요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "와이어(금속) 제본도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "금속 와이어 제본은 하지 않아요. 360도 활짝 펴지는 크리스탈 링 스프링제본만 하고 있어서, 책을 펼쳐 놓고 필기하기 편해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "두꺼운 책도 한 권으로 묶을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "두께가 3cm를 넘는 책은 여러 권으로 나누는 분권을 안내드려요. 나누려는 페이지 구간과 완성할 권수를 알려 주시면 상담해 드릴게요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A3 크기도 제본되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A3·B4 링제본은 하지 않아요. 제본하려는 크기와 두께를 알려 주시면 가능한지 상담해 드릴게요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "인쇄 제본과 북스캔 후 재제본은 어떻게 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "인쇄 제본은 파일 출력 비용에 제본 비용을 더해요. 북스캔 후 재제본은 재단한 책을 스프링으로 다시 묶는 작업이고, 스캔·재단·OCR은 별도 항목이에요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "학원 교재나 기업 자료를 대량으로 맡기려면요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "페이지 수, 출력 방식, 권수와 필요한 날짜를 준비해 문의해 주세요. 대량 제본 작업은 수량·일정에 따라 별도 견적으로 안내해 드립니다. 세금계산서 등 필요한 서류도 함께 상담하실 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "예약 없이 방문해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예약제로 운영해요. 네이버 예약 후 방문하시면 두께와 분권 여부를 확인해 작업 방식을 안내드릴게요."
+      }
     }
   ]
 }
@@ -110,32 +204,81 @@
       <div class="container">
         <nav class="breadcrumbs" aria-label="현재 위치"><ol><li><a href="https://scanday.kr/">홈</a></li><li><a href="https://scanday.kr/#services">서비스 안내</a></li><li aria-current="page">서비스 상세</li></ol></nav>
         <h1>왕십리·한양대 스프링 제본 및 분철</h1>
-        <p>북스캔 후 재제본은 물론, 인쇄물도 깔끔하게. 넘김이 부드러운 최고급 크리스탈 링 사용.</p>
+        <p>북스캔 후 복원 제본은 물론, 인쇄물 스프링제본도 깔끔하게. 360도 펴지는 크리스탈 링을 써서 필기할 때도 편해요.</p>
         <img src="../assets/premium_spring_binding.webp" alt="프리미엄 제본 결과물" decoding="async" width="1024" height="1024" srcset="../assets/premium_spring_binding-480.webp 480w, ../assets/premium_spring_binding.webp 1024w" sizes="(max-width: 800px) calc(100vw - 50px), 800px">
       </div>
     </section>
     <section class="detail-content container">
       <h2>스캔데이만의 제본 디테일</h2>
-      <aside class="service-summary" aria-label="요금 및 이용 안내"><h2>스프링 제본·분철 요금 안내</h2><p>스프링 제본은 권당 3,000원, 재단은 권당 1,000원입니다. 출력 후 제본은 인쇄비와 제본비를 합산합니다. 예를 들어 A4 흑백 100쪽 인쇄와 1권 제본은 8,000원입니다.</p><p>교재의 두께와 분권 수, 대량 작업 일정은 방문 전 문의해 주세요.</p><p><a href="../price_calculator.html">예상 가격 계산하기</a> · <a href="../index.html#pricing">전체 가격표 보기</a> · <a href="../index.html#reservation">영업시간 및 방문 안내</a></p></aside>
+      <aside class="service-summary" aria-label="요금 및 이용 안내">
+        <h2>스프링제본·분철 요금 안내</h2>
+        <table class="price-table">
+          <thead>
+            <tr><th scope="col">작업</th><th scope="col">요금</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>스프링제본 (크리스탈 링)</td><td class="price">권당 3,000원</td></tr>
+            <tr><td>재단 (분철·스캔 전 재단)</td><td class="price">권당 1,000원</td></tr>
+            <tr><td>출력 후 제본 예시 (A4 흑백 100쪽 인쇄 + 1권 제본)</td><td class="price">8,000원</td></tr>
+          </tbody>
+        </table>
+        <p>출력 후 제본은 인쇄비와 제본비를 합쳐서 계산해요. 두께가 3cm를 넘는 책은 분권을 안내드리고, A3·B4 링제본은 하지 않아요.</p>
+        <p>대량 제본 작업은 수량·일정에 따라 별도 견적으로 안내해 드립니다.</p>
+        <p><a href="../price_calculator.html">예상 가격 계산하기</a> · <a href="../index.html#pricing">전체 가격표 보기</a> · <a href="../index.html#reservation">영업시간 및 방문 안내</a></p>
+      </aside>
       <div class="feature-list">
         <div class="feature-item">
           <h3>📐 장비를 이용한 정밀 재단</h3>
-          <p>전자동 커팅기를 사용하여 책의 손상을 최소화하고, 스캔 및 제본 시 가장 깔끔한 단면을 제공합니다.</p>
+          <p>전자동 커팅기로 책 손상을 최소화하고, 스캔이나 제본할 때 가장 깔끔한 단면을 만들어 드려요.</p>
         </div>
         <div class="feature-item">
-          <h3>📖 튼튼하고 잘 펴지는 스프링</h3>
-          <p>최고급 크리스탈 링을 사용하여 360도 회전이 부드러우며, 두꺼운 전공책도 튼튼하게 고정됩니다.</p>
+          <h3>📖 크리스탈 링 스프링제본</h3>
+          <p>360도 활짝 펴지는 크리스탈 링으로 제본해요. 두꺼운 전공책도 튼튼하게 잡아주고, 펼쳐 놓고 필기하기도 편해요.</p>
         </div>
         <div class="feature-item">
-          <h3>🏢 기업 & 학원 대량 제휴 (B2B)</h3>
-          <p>PDF 인쇄·제본, 학원 교재 대량 분철, 기업 문서 정기 제본은 수량·일정에 따라 별도 단가로 안내해 드리며, 세금계산서 및 행정 절차를 지원합니다.</p>
+          <h3>🏢 기업 &amp; 학원 대량 제휴 (B2B)</h3>
+          <p>PDF 인쇄·제본, 학원 교재 대량 분철, 기업 문서 정기 제본을 상담해 드려요. 대량 제본 작업은 수량·일정에 따라 별도 견적으로 안내해 드립니다. 세금계산서 같은 서류도 함께 상담하실 수 있어요.</p>
         </div>
       </div>
     </section>
-    <div class="container"><section class="service-faq" aria-labelledby="service-questions"><h2 id="service-questions">제본·분철 상담 전 확인하세요</h2><details><summary>인쇄 제본과 북스캔 후 재제본은 어떻게 다른가요?</summary><p>인쇄 제본은 파일 출력 비용에 제본 비용을 더합니다. 북스캔 후 재제본은 재단한 책을 스프링으로 다시 묶는 작업이며, 스캔·재단·OCR은 별도 항목입니다.</p></details><details><summary>두꺼운 책을 여러 권으로 나눌 수 있나요?</summary><p>분권하려는 페이지 구간과 완성할 권수를 알려 주세요. 책의 두께와 재질에 따라 작업 방법이 달라질 수 있으므로 정확한 비용은 상담 시 확인해 주세요.</p></details><details><summary>학원 교재나 기업 자료를 대량으로 맡기려면요?</summary><p>페이지 수, 출력 방식, 권수와 필요한 날짜를 준비해 문의해 주세요. 대량 작업의 일정과 견적, 세금계산서 등 필요한 서류를 함께 상담하실 수 있습니다.</p></details></section></div>
+    <section class="detail-content container">
+      <h2>스프링제본 이용 순서</h2>
+      <ol class="step-list">
+        <li><span class="step-no">1. 네이버 예약</span><p>예약제로 운영해요. 방문 전에 네이버 예약으로 시간을 잡아 주세요.</p></li>
+        <li><span class="step-no">2. 방문 상담</span><p>책이나 인쇄물의 두께, 분권 여부, 완성할 권수를 함께 확인해요.</p></li>
+        <li><span class="step-no">3. 재단·제본</span><p>정밀 재단 후 크리스탈 링으로 스프링제본해요. 북스캔 후 복원 제본도 같은 방식으로 진행해요.</p></li>
+        <li><span class="step-no">4. 픽업</span><p>완성된 제본물을 매장에서 찾아가시면 돼요. 왕십리역 6번 출구에서 도보 261m예요.</p></li>
+      </ol>
+    </section>
+    <section class="detail-content container">
+      <h2>이런 제본을 맡기세요</h2>
+      <div class="use-list">
+        <div class="use-item">
+          <h3>전공책·교재 분철</h3>
+          <p>두꺼운 전공책, 단원별로 나눠서 스프링제본하면 훨씬 가볍게 들고 다닐 수 있어요. 펼쳐 놓고 필기하기도 편해서 한양대 학생분들이 많이 맡기세요.</p>
+        </div>
+        <div class="use-item">
+          <h3>논문·자료집 제본</h3>
+          <p>출력한 논문이나 자료집은 크리스탈 링으로 묶으면 제출할 때도, 보관할 때도 깔끔해요.</p>
+        </div>
+        <div class="use-item">
+          <h3>악보·포트폴리오</h3>
+          <p>360도 활짝 펴지는 링이라 악보처럼 넘기며 보는 자료, 포트폴리오처럼 펼쳐서 보여주는 자료에 딱 맞아요.</p>
+        </div>
+        <div class="use-item">
+          <h3>학원 교재·기업 문서 대량 제본</h3>
+          <p>학원 교재 분철, 기업 문서 정기 제본도 상담해 드려요. 대량 제본 작업은 수량·일정에 따라 별도 견적으로 안내해 드립니다.</p>
+        </div>
+      </div>
+    </section>
+    <div class="container"><section class="service-faq" aria-labelledby="service-questions"><h2 id="service-questions">제본·분철 상담 전 확인하세요</h2><details><summary>스프링제본 가격은 얼마인가요?</summary><p>스프링제본은 권당 3,000원, 재단은 권당 1,000원이에요. 출력 후 제본은 인쇄비와 제본비를 합쳐서 계산해요. 예를 들어 A4 흑백 100쪽 인쇄와 1권 제본은 8,000원이에요.</p></details><details><summary>와이어(금속) 제본도 되나요?</summary><p>금속 와이어 제본은 하지 않아요. 360도 활짝 펴지는 크리스탈 링 스프링제본만 하고 있어서, 책을 펼쳐 놓고 필기하기 편해요.</p></details><details><summary>두꺼운 책도 한 권으로 묶을 수 있나요?</summary><p>두께가 3cm를 넘는 책은 여러 권으로 나누는 분권을 안내드려요. 나누려는 페이지 구간과 완성할 권수를 알려 주시면 상담해 드릴게요.</p></details><details><summary>A3 크기도 제본되나요?</summary><p>A3·B4 링제본은 하지 않아요. 제본하려는 크기와 두께를 알려 주시면 가능한지 상담해 드릴게요.</p></details><details><summary>인쇄 제본과 북스캔 후 재제본은 어떻게 다른가요?</summary><p>인쇄 제본은 파일 출력 비용에 제본 비용을 더해요. 북스캔 후 재제본은 재단한 책을 스프링으로 다시 묶는 작업이고, 스캔·재단·OCR은 별도 항목이에요.</p></details><details><summary>학원 교재나 기업 자료를 대량으로 맡기려면요?</summary><p>페이지 수, 출력 방식, 권수와 필요한 날짜를 준비해 문의해 주세요. 대량 제본 작업은 수량·일정에 따라 별도 견적으로 안내해 드립니다. 세금계산서 등 필요한 서류도 함께 상담하실 수 있어요.</p></details><details><summary>예약 없이 방문해도 되나요?</summary><p>예약제로 운영해요. 네이버 예약 후 방문하시면 두께와 분권 여부를 확인해 작업 방식을 안내드릴게요.</p></details></section></div>
+    <section class="detail-content container">
+      <h2>스프링제본 더 알아보기</h2>
+      <p class="related-links"><a href="../blog/wangsimni-spring-binding-price.html">왕십리 스프링제본, 권당 3,000원 — 제본 가격 안내</a><br><a href="../blog/print-spring-binding.html">출력하고 바로 스프링 제본까지, 왕십리 스캔데이에서 한 번에</a></p>
+    </section>
     <section class="cta-area">
       <div class="container">
-        <h2>스프링 제본과 분철을 상담해 보세요</h2>
+        <h2>스프링제본과 분철을 상담해 보세요</h2>
         <br>
         <a href="https://map.naver.com/p/entry/place/1081628388?placePath=/ticket" class="btn-pill" target="_blank" data-track="click" data-category="conversion" data-action="reserve_naver" data-label="service_page_bottom" rel="noopener noreferrer">네이버 예약하기</a>
         <a href="../index.html" class="btn-pill btn-secondary" style="margin-left:10px;" data-track="click" data-category="navigation" data-action="go_home" data-label="service_page_bottom">메인 페이지로</a>
